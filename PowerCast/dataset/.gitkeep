@@ -1,0 +1,2 @@
+# PowerCast Directory Placeholder
+Place your 670 container workload CSV files here, or set POWERCAST_DATASET_DIR in .env (e.g. D:\PowerCast\dataset).
